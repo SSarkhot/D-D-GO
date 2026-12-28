@@ -59,12 +59,14 @@ test("private check binds to actor, survives retries and resolves exactly once",
   g.db.close();
 });
 test("host confirms missing skill and an advantage check blocks turn completion", () => {
-  const g = game();
+  const seed = JSON.parse(fs.readFileSync("demo.json"));
+  for (const hero of seed.party) delete hero.fields.Investigation;
+  const g = openGame(":memory:", seed);
   act(g, -1, "combat", {});
   const hero = g.view(-1).order[0].hero;
   const ref = act(g, -1, "check", { hero, skill: "Investigation", n: 12 }).key;
   assert.throws(() => act(g, -1, "next", {}));
-  if (hero === 1) assert.throws(() => act(g, hero, "roll", { ref }));
+  assert.throws(() => act(g, hero, "roll", { ref }));
   act(g, -1, "check", {
     hero,
     ref,
