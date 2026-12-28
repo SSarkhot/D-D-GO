@@ -1,0 +1,107 @@
+{
+  "title": "The Bell at Dusk",
+  "scene": "A bell rings across the empty harbor. What do you do?",
+  "secret": "The keeper hid the keys in the tower.",
+  "party": [
+    {
+      "name": "Arlen",
+      "id": 1,
+      "player": "Player One",
+      "species": "Human",
+      "job": "Scout",
+      "level": 1,
+      "hp": 11,
+      "scores": [
+        12,
+        12,
+        12,
+        14,
+        12,
+        10
+      ],
+      "fields": {
+        "Init": "+1",
+        "Speed": "30 ft.",
+        "Investigation": "+2",
+        "spellSlotHeader1": "1",
+        "AC": "12"
+      },
+      "clue": "Red leaves trail from the quay to the tower."
+    },
+    {
+      "name": "Vale",
+      "id": 2,
+      "player": "Player Two",
+      "species": "Human",
+      "job": "Scout",
+      "level": 1,
+      "hp": 10,
+      "scores": [
+        12,
+        12,
+        12,
+        14,
+        12,
+        10
+      ],
+      "fields": {
+        "Init": "+1",
+        "Speed": "30 ft.",
+        "Investigation": "+2",
+        "spellSlotHeader1": "1",
+        "AC": "12"
+      },
+      "clue": ""
+    },
+    {
+      "name": "Pip Rowan",
+      "id": 3,
+      "player": "Player Three",
+      "species": "Human",
+      "job": "Scout",
+      "level": 1,
+      "hp": 12,
+      "scores": [
+        12,
+        12,
+        12,
+        14,
+        12,
+        10
+      ],
+      "fields": {
+        "Init": "+1",
+        "Speed": "30 ft.",
+        "Investigation": "+2",
+        "spellSlotHeader1": "1",
+        "AC": "12"
+      },
+      "clue": ""
+    },
+    {
+      "name": "Tess",
+      "id": 4,
+      "player": "Player Four",
+      "species": "Human",
+      "job": "Scout",
+      "level": 1,
+      "hp": 14,
+      "scores": [
+        12,
+        12,
+        12,
+        14,
+        12,
+        10
+      ],
+      "fields": {
+        "Init": "+1",
+        "Speed": "30 ft.",
+        "Investigation": "+2",
+        "spellSlotHeader1": "1",
+        "AC": "12"
+      },
+      "clue": ""
+    }
+  ]
+}
